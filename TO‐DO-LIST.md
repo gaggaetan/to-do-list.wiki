@@ -3,6 +3,9 @@ L'objectif du projet est de créer un programme permettant de partager une liste
 
 Il peut y avoir un nombre indéfini de clients communiquant avec la base de données. Tout ceux si pourront effectuer des requêtes pour ajouter tâche, supprimer une tâche et la clôture de la base de données. De plus, la base de données devra informer tous les clients dès qu'elle recevra une requête d'un client, afin qu'ils soient informés des changements éventuels dans les tâches.
 
+## lien vers la vidéo
+Voici le lien vers la vidéo : [ici](https://ephec.sharepoint.com/:v:/r/sites/enregistrement796/Documents%20partages/General/Recordings/R%C3%A9union%20dans%20%C2%AB%C2%A0General%C2%A0%C2%BB-20231210_031817-Enregistrement%20de%20la%20r%C3%A9union.mp4?csf=1&web=1&e=Ue9bXP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
 ## Les AA avec une petite explication
 Pour ce projet j'ai voulu apprendre le python avancé en passant par 8 AA, les voici avec une petite explication de leur implémentation.
 
