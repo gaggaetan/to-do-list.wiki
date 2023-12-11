@@ -2,7 +2,7 @@
 Le Model-View-Présentateur est une manière architecturale de représenter un programme. Ce modèle est souvent utiliser lorsque nous devons gérer plusieurs clients car cela les obligent de passer par le "présentateur", ce qui va faciliter la programmation en cas de modifications dans le code.
 
 Plus concrètement, nous avons 3 catégories dans notre programme : 
-- Le modèle : Le modèle contient toutes les informations (ex : DB) et les partie logique de l'application. Celui ci est unique dans l'application. Celui ci ne contient aucune logique lié à l'interface utilisateur. Quand le modèle veut communiquer avec la vue, il doit passer par le présentateur.
+- Le modèle : Le modèle contient toutes les informations (ex : DB) et les parties logique de l'application. Celui ci est unique dans l'application. Celui ci ne contient aucune logique lié à l'interface utilisateur. Quand le modèle veut communiquer avec la vue, il doit passer par le présentateur.
 - La vue : La vue va gérer tout ce qui est lier à l'affichage des informations, il devra aussi s'occuper des interactions avec l'utilisateur. Quand la vue veut communiquer avec le modèle, il doit passer par le présentateur. il peut bien sur y avoir plusieurs vue (donc utilisateurs).
 - Le présentateur : Celui ci va agir comme intermédiaire entre le modèle et la vue. il va plus concrètement traiter les demandes de la vue et les transférer au modèle si besoin (et vice -versa).
 
