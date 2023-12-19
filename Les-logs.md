@@ -20,3 +20,5 @@ Ces diffèrent niveaux de logs vont permettre au moment du chois de niveau que l
 Dans mon programme j'ai installer des logs à ma Class 'ToDoListDB' , j'ai utiliser beaucoup de logs d'infos dans mon programme pour signifier qu'une action avait été bien effectuer dans ma base de données, les logs d'erreur sont utiliser lorsqu'une action dans ma base de donnée à générer une erreur et les logs de critical sont exécuter si la base de donné n'a pas pu correctement se vider/créer.
 
 Vous pouvez retrouver ces modifications dans le commit [72d62211e7cf74a2ec49e2d8086533494b1a4c7d](https://github.com/gaggaetan/to-do-list/commit/72d62211e7cf74a2ec49e2d8086533494b1a4c7d)
+
+Et voila le lien de la vidéo qui montre l'implémentation de logs
