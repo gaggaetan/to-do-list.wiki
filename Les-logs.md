@@ -21,4 +21,4 @@ Dans mon programme j'ai installer des logs à ma Class 'ToDoListDB' , j'ai utili
 
 Vous pouvez retrouver ces modifications dans le commit [72d62211e7cf74a2ec49e2d8086533494b1a4c7d](https://github.com/gaggaetan/to-do-list/commit/72d62211e7cf74a2ec49e2d8086533494b1a4c7d)
 
-Et voila le lien de la vidéo qui montre l'implémentation de logs
+Et voila le lien de la vidéo qui montre l'implémentation de logs : [ici](https://ephec.sharepoint.com/:v:/r/sites/enregistrement796/Documents%20partages/General/Recordings/R%C3%A9union%20dans%20%C2%AB%C2%A0General%C2%A0%C2%BB-20231219_174046-Enregistrement%20de%20la%20r%C3%A9union.mp4?csf=1&web=1&e=zZQ8kX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
